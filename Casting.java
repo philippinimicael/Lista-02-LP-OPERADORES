@@ -1,0 +1,18 @@
+// Micael Philippini Tortorella
+
+public class Casting {
+	
+	public static void main (String[] args) {
+		
+		long numero1 = 2147483648L;
+		
+		int numero2 = (int) numero1;
+		
+		System.out.println("Valor da 1ª variavel: " + numero1);
+			 
+		System.out.println("Valor da 2ª variavel: " + numero2);
+	}
+}
+
+// Micael Philippini Tortorella
+
